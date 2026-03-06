@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IndusTech Pro - Consultoría en Ingeniería Industrial</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    
+    <style>
+        :root {
+            /* --- PALETA INDUSTRIAL PROFESIONAL --- */
+            --color-primario: #0d47a1; /* Azul Cobalto */
+            --color-oscuro: #212121;   /* Gris Carbón */
+            --color-acento: #00e5ff;   /* Cyan Eléctrico */
+        }
+
+        body { font-family: 'Roboto', sans-serif; background-color: #f4f7f9; color: var(--color-oscuro); }
+        .navbar { background-color: var(--color-oscuro) !important; border-bottom: 3px solid var(--color-primario); }
+        .navbar-brand { font-weight: 800; letter-spacing: 1px; }
+        
+        .hero-industrial { 
+            background: linear-gradient(rgba(33, 33, 33, 0.85), rgba(33, 33, 33, 0.85)), 
+            url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1200') center/cover; 
+            padding: 100px 0; text-align: center; color: white;
+        }
+
+        .card-pro { 
+            border: none; border-radius: 0; 
+            background: white; transition: 0.3s; 
+            border-top: 4px solid var(--color-primario);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+        .card-pro:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(13, 71, 161, 0.15); }
+        
+        .btn-industrial { 
+            background-color: var(--color-primario); color: white; font-weight: 700; 
+            border: none; padding: 15px 40px; border-radius: 4px;
+            text-transform: uppercase;
+        }
+        .btn-industrial:hover { background-color: #1565c0; color: white; }
+
+        .form-control { border-radius: 2px; border: 1px solid #ced4da; padding: 12px; }
+        
+        .firma-vibras {
+            border-top: 1px solid #ddd;
+            padding-top: 40px;
+            margin-top: 60px;
+            color: #777;
+            font-size: 0.85rem;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="material-icons me-2 text-info">precision_manufacturing</i>
+                <span>INDUSTRECH PRO</span>
+            </a>
+            <a href="#contacto" class="btn btn-info btn-sm px-4 fw-bold">SOLICITAR CONSULTORÍA</a>
+        </div>
+    </nav>
+
+    <header class="hero-industrial">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Eficiencia, Calidad y Resultados</h1>
+            <p class="lead mb-4">Optimización de procesos productivos, gestión de cadena de suministro y consultoría en mejora continua (Lean Six Sigma).</p>
+            <a href="#contacto" class="btn btn-industrial shadow-lg">Optimizar mi Empresa</a>
+        </div>
+    </header>
+
+    
+    <section class="container py-5">
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="card card-pro p-4 h-100">
+                    <i class="material-icons mb-3" style="font-size: 50px; color: var(--color-primario);">settings_suggest</i>
+                    <h5 class="fw-bold text-uppercase">Mejora de Procesos</h5>
+                    <p class="small text-muted">Reducción de desperdicios y optimización de tiempos mediante metodologías ágiles y Kaizen.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-pro p-4 h-100">
+                    <i class="material-icons mb-3" style="font-size: 50px; color: var(--color-primario);">inventory</i>
+                    <h5 class="fw-bold text-uppercase">Cadena de Suministro</h5>
+                    <p class="small text-muted">Diseño y gestión de logística, inventarios y planeación de la producción (MRP/ERP).</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-pro p-4 h-100">
+                    <i class="material-icons mb-3" style="font-size: 50px; color: var(--color-primario);">analytics</i>
+                    <h5 class="fw-bold text-uppercase">Análisis de Datos</h5>
+                    <p class="small text-muted">Toma de decisiones basadas en datos (Business Intelligence) y control estadístico de calidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-7">
+                <div class="bg-white p-5 shadow border">
+                    <h2 class="text-center fw-bold mb-4">Brief del Proyecto</h2>
+                    <form id="industrialForm">
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Nombre o Empresa</label>
+                            <input type="text" id="nombre" class="form-control" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Área de Interés</label>
+                            <select id="area" class="form-select">
+                                <option value="Optimización de Planta">Optimización de Planta</option>
+                                <option value="Gestión Logística">Gestión Logística</option>
+                                <option value="Implementación ISO">Implementación Normas ISO</option>
+                                <option value="Seguridad Industrial">Seguridad y Salud en el Trabajo</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Descripción del Desafío</label>
+                            <textarea id="desafio" class="form-control" rows="3" placeholder="Cuéntame sobre el problema a resolver..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-industrial w-100 mt-3 d-flex align-items-center justify-content-center">
+                            <span class="material-icons me-2">send</span> SOLICITAR ANÁLISIS TÉCNICO
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container text-center py-5 firma-vibras">
+        <p class="mb-1">© 2026 IndusTech Solutions | Caucasia, Ant.</p>
+        <p class="fw-bold mb-4" style="color: var(--color-primario);">INGENIERÍA DE CLASE MUNDIAL</p>
+        <hr class="w-25 mx-auto mb-4">
+        <p class="mb-0">App desarrollada por <strong>Vibras Positivas</strong></p>
+        <p>Derecho de autor (311 770 0431)</p>
+    </footer>
+
+    <script>
+        const CONFIG = {
+            whatsapp: "573117700431"
+        };
+
+        document.getElementById('industrialForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const n = document.getElementById('nombre').value;
+            const a = document.getElementById('area').value;
+            const d = document.getElementById('desafio').value;
+
+            const texto = `*SOLICITUD DE CONSULTORÍA INDUSTRIAL*%0A` +
+                          `--------------------------------%0A` +
+                          `*Cliente:* ${n}%0A` +
+                          `*Área:* ${a}%0A` +
+                          `*Desafío:* ${d}%0A` +
+                          `--------------------------------%0A` +
+                          `_Desarrollado por Vibras Positivas_`;
+
+            window.open(`https://wa.me/${CONFIG.whatsapp}?text=${texto}`, '_blank');
+        });
+    </script>
+</body>
+</html>
